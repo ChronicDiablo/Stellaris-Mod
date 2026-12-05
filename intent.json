@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "workshopId": "2266123694",
+  "defines": {
+    "NAI.SLAVE_BUY_EC_THRESHOLD": 10000,
+    "NGameplay.GOVERNMENT_CIVIC_POINTS_BASE": 4,
+    "NGameplay.ETHOS_MAX_POINTS": 4,
+    "NGameplay.MAX_TRADE_DEAL_LENGTH_YEARS": 100,
+    "NGameplay.FAVOR_CAP": 20,
+    "NGameplay.EDICT_CAPACITY_BASE": 2
+  },
+  "diplomacyUpkeep": {
+    "non_aggression_pact": 0,
+    "migration_pact": 0,
+    "research_agreement": 0,
+    "commercial_pact": 0
+  },
+  "origins": {
+    "origin_shroudwalker_apprentice": {
+      "requireSpiritualism": false,
+      "excludedEthics": [
+        "ethic_materialist",
+        "ethic_fanatic_materialist",
+        "ethic_absolute_materialist"
+      ],
+      "preserveOtherVanillaRestrictions": true
+    }
+  },
+  "vanillaFallbackOrigins": [
+    "origin_scion"
+  ]
+}
