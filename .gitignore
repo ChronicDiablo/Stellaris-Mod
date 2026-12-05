@@ -1,0 +1,29 @@
+# Local archives and game copies
+*.zip
+*.7z
+*.rar
+/vanilla/
+/game-files/
+
+# Local output
+/reports/
+/logs/
+/staging/
+*.log
+
+# Local secrets and Steam authentication
+.env
+.env.*
+!.env.example
+/secrets/
+/steamcmd/
+*.ssfn
+ssfn*
+config.vdf
+loginusers.vdf
+
+# Editor and OS artifacts
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
