@@ -1,0 +1,15 @@
+# Normalize text in Git and use LF for cross-platform game files.
+* text=auto
+*.txt text eol=lf
+*.mod text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.vdf text eol=lf
+*.ps1 text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.png binary
+*.jpg binary
+*.dds binary
