@@ -1,0 +1,14 @@
+NAI = {
+
+	SLAVE_BUY_EC_THRESHOLD = 10000 # if we have less ec than this, dont buy slaves
+	}
+	
+NGameplay = {
+
+	GOVERNMENT_CIVIC_POINTS_BASE		= 4		# Base amount of civic points (to "pay" for government civic costs)
+	ETHOS_MAX_POINTS					= 4	# Number of points which you can spend on ethos.
+	MAX_TRADE_DEAL_LENGTH_YEARS				= 100	# Maximum length of a trade deal in years.
+	FAVOR_CAP							= 20		# Max amount of favors from same empire that can be stored
+	EDICT_CAPACITY_BASE					= 2			# Max number of active edicts before penalties kick in
+	}
+	
