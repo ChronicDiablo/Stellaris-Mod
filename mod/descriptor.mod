@@ -4,5 +4,5 @@ tags={
     "Diplomacy"
 }
 name="Diablo's Diplomacy Influence + Civic Changes"
-supported_version="4.6.*"
+supported_version="v4.6.*"
 remote_file_id="2266123694"
