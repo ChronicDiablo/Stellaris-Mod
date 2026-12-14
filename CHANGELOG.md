@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.0 artwork refresh — 2026-12-14
+
+- Replaced the cover with custom AI-assisted artwork and added the descriptor picture property.
+- Published to the existing Workshop item from verified production commit b253647e136aadae45e90f4c0d1212f98d82e335.
+- All five downloaded subscriber payload files matched committed bytes exactly after Steam refreshed its local download.
+- New Workshop and launcher artwork confirmed; no launcher compatibility warning; game launched successfully.
+- No gameplay changes. Version remains 3.0 and declared support remains v4.6.*. The original v3.0 tag is unchanged.
+
 ## Compatibility review — 2026-12-14
 
 - Stellaris v4.6.2: all nine tracked vanilla fingerprints unchanged from v4.6.1; 29 pass, 2 expected warnings, 0 failure, 13 info.
